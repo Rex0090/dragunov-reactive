@@ -1,0 +1,13 @@
+Firefox
+Konsole
+Copilot
+Bridge
+Surfshark
+.*Video.*
+Kate
+TestWindow
+konsole
+zsh
+.*konsole.*
+.*zsh.*
+~:zsh-konsole

@@ -1,0 +1,19 @@
+Mon 27 Oct 09:34:08 EDT 2025: 🔍 Starting test
+Mon 27 Oct 09:34:08 EDT 2025: 🧠 Current windows:
+Wayland to X Recording bridge — Xwayland Video Bridge
+Surfshark
+Mon 27 Oct 09:34:08 EDT 2025: ❌ No match for: Firefox ESR
+Mon 27 Oct 09:34:08 EDT 2025: ❌ No match for: Konsole
+Mon 27 Oct 09:34:08 EDT 2025: ❌ No match for: Copilot
+Mon 27 Oct 09:34:08 EDT 2025: ❌ No match for: Kate
+Mon 27 Oct 09:34:08 EDT 2025: ✅ Test complete
+Mon 27 Oct 09:37:16 EDT 2025: 🔍 Starting test
+Mon 27 Oct 09:37:16 EDT 2025: 🧠 Current windows:
+Wayland to X Recording bridge — Xwayland Video Bridge
+Surfshark
+Mon 27 Oct 09:37:16 EDT 2025: ✅ Match found: Surfshark
+Mon 27 Oct 09:37:19 EDT 2025: ✅ Match found: Xwayland
+Mon 27 Oct 09:37:22 EDT 2025: ✅ Match found: Recording bridge
+Mon 27 Oct 09:37:25 EDT 2025: ✅ Match found: 
+Mon 27 Oct 09:37:27 EDT 2025: ✅ Match found: 
+Mon 27 Oct 09:37:30 EDT 2025: ✅ Test complete

@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=Dragunov Reactive Toolkit
+Comment=Trigger sound effects based on window events
+Exec=konsole --noclose -e ~/dragunov-reactive/scripts/dragunov-selective.sh
+Icon=media-playback-start
+Categories=Utility;
+Terminal=false
+Actions=Validate;EditTriggers;Debug;Fire
+
+[Desktop Action Validate]
+Name=Validate System
+Exec=konsole --noclose -e ~/dragunov-reactive/scripts/dragunov-validator.sh --fix
+
+[Desktop Action EditTriggers]
+Name=Edit Triggers
+Exec=~/dragunov-reactive/scripts/edit-triggers.sh
+
+[Desktop Action Debug]
+Name=Run Debug Mode
+Exec=konsole --noclose -e ~/dragunov-reactive/scripts/dragunov-debug.sh
+
+[Desktop Action Fire]
+Name=Manual Fire
+Exec=ffplay -nodisp -autoexit ~/dragunov-reactive/assets/Gunshot\ Dragunov.mp3

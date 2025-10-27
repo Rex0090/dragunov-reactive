@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Dragunov Selective Close
+Exec=/home/rex/dragunov-reactive/scripts/dragunov-selective.sh
+Type=Application
+Terminal=false
+X-GNOME-Autostart-enabled=true
